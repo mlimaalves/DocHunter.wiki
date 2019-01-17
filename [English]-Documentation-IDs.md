@@ -28,3 +28,21 @@ This is a list of the current XML Documentation IDs that are used by the C# code
 ------------------
 > * **&Doc:ToDoList&:** Contains the To Do List Card content from the comment block:  
 > ![](https://github.com/mlimaalves/RegexDocs/blob/master/wiki/img/xml_id_doc_todo_identifier.png)
+------------------
+> * **&Doc:SyntaxArea&:** Contains the Example Card content from the comment block:  
+> ![](https://github.com/mlimaalves/RegexDocs/blob/master/wiki/img/xml_id_doc_syntax_identifier.png)
+------------------
+> * **&Doc:Param&:** Contains the Parameters Card content from the comment block:  
+> ![](https://github.com/mlimaalves/RegexDocs/blob/master/wiki/img/xml_id_doc_param_identifier.png)
+------------------
+> * **&Doc:Return&:** Contains the Return Card content from the comment block:  
+> ![](https://github.com/mlimaalves/RegexDocs/blob/master/wiki/img/xml_id_doc_return_identifier.png)
+------------------
+> * **&Doc:CodeBoxArea&:** Contains the Codebox Card content, which is the entire source-code itself. There is the possibility to manually drag the box borders to fit the code lines in the screen:  
+> ![](https://github.com/mlimaalves/RegexDocs/blob/master/wiki/img/xml_id_doc_codebox_identifier.png)
+------------------
+> * **&ErrorArea&:** Contains the file Errors Tab content. Each identified error will be a new Card in the Error List. The default error texts are inside the language file. They accept Character Data (<![CDATA[]]>) Tags in their content, which means that you may customize the font style as you want:  
+**LANGUAGES/en-us.xml:**  
+> ![](https://github.com/mlimaalves/RegexDocs/blob/master/wiki/img/xml_id_error_file.png)
+**RESULT:**  
+> ![](https://github.com/mlimaalves/RegexDocs/blob/master/wiki/img/xml_id_error_result.png)
