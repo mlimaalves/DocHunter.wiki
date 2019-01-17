@@ -1,7 +1,7 @@
+> Welcome to the source repository for RegexDocs
+
 RegexDocs - A free code tool optimized for creating documentation standards
 =============================================================
-
-Welcome to the source repository for RegexDocs
 
 What is RegexDocs?
 ------------------
