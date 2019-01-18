@@ -20,11 +20,12 @@ XML Nodes Explanation
 | `translation->item id='tab_documentation'->text` | Changes the Documentation Tab Title text. |
 | `translation->item id='tab_history'->text` | Changes the Changesets / History Tab Title text. |
 | `translation->item id='tab_errors'->text` | Changes the Documentation Errors Tab Title text. |
-| `translation->item id='tab_todo'->text` | Changes the To Do List Card Title text. |
-| `translation->item id='tab_todo'->text` | Changes the To Do List Card Title text. |
-| `translation->item id='tab_todo'->text` | Changes the To Do List Card Title text. |
-| `translation->item id='tab_todo'->text` | Changes the To Do List Card Title text. |
-| `translation->item id='tab_todo'->text` | Changes the To Do List Card Title text. |
+| `translation->item id='crd_todo'->text` | Changes the To Do List Card Title text. |
+| `translation->item id='crd_examples'->text` | Changes the Examples/Tests Card Title text. |
+| `translation->item id='crd_params'->text` | Changes the Parameters /Arguments Card Title text. |
+| `translation->item id='crd_return'->text` | Changes the Return Card Title text. |
+| `translation->item id='crd_code'->text` | Changes the Source-Code Box Card Title text. |
+| `translation->item id='crd_code'->text` | Changes the Source-Code Box Card Title text. |
 
 > `translation->item id='**btn_search**'->text ` 
 > 
