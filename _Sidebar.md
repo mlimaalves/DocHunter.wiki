@@ -9,3 +9,4 @@ __**Summary**
   - [XML Language File](https://github.com/mlimaalves/RegexDocs/wiki/%5BEnglish%5D-XML-Language-File)
   - [XML Project Configuration File](https://github.com/mlimaalves/RegexDocs/wiki/%5BEnglish%5D-Project-Configuration-File)
   - [XML Programming Language File](https://github.com/mlimaalves/RegexDocs/wiki/%5BEnglish%5D-XML-Programming-Language-File)
+- [How To](https://github.com/mlimaalves/RegexDocs/wiki/%5BEnglish%5D-How-To)
