@@ -2,8 +2,7 @@ RegexDocs - A free code tool optimized for creating documentation standards
 =============================================================
 > The Documentation IDs are used to correctly fill the documentation content, replacing the &ID& text with the information. They are placed in specific parts of the Navigation.HTML and Code.HTML files
 
-XML Identifiers
-------------------
+# XML Identifiers
 This is a list of the current XML Documentation IDs that are used by the C# codes:  
 > * **&nameArea&:** Used in the external CSS Styles and JavaScript href Tags. This allows the documentation folder to be copied and pasted anywhere. Instead of fixing the directories (e.g. C:\TEMP\Project), RegexDocs uses ./ to dynamically set the working files (e.g. ./TEMP/Project):  
 > ![](https://github.com/mlimaalves/RegexDocs/blob/master/wiki/img/xml_id_namearea_identifier.png)
