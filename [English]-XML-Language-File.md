@@ -13,17 +13,30 @@ The Dictionary IDs have of the same concept of Document IDs from the previous se
 XML Nodes Explanation
 ------------------
 [Language file node list](abc)  
-> translation->item id='**btn_search**'->text  
-> Changes the Search Button Background text according to the language that was set.  
 
-> translation->item id='**tab_documentation**'->text  
-> Changes the Documentation Tab Title text.  
+| XML NODE | DESCRIPTION |
+| --- | --- |
+| `translation->item id='btn_search'->text` | Changes the Search Button Background text according to the language that was set. |
+| `translation->item id='tab_documentation'->text` | Changes the Documentation Tab Title text. |
+| `translation->item id='tab_history'->text` | Changes the Changesets / History Tab Title text. |
+| `translation->item id='tab_errors'->text` | Changes the Documentation Errors Tab Title text. |
+| `translation->item id='tab_todo'->text` | Changes the To Do List Card Title text. |
+| `translation->item id='tab_todo'->text` | Changes the To Do List Card Title text. |
+| `translation->item id='tab_todo'->text` | Changes the To Do List Card Title text. |
+| `translation->item id='tab_todo'->text` | Changes the To Do List Card Title text. |
+| `translation->item id='tab_todo'->text` | Changes the To Do List Card Title text. |
+
+> `translation->item id='**btn_search**'->text ` 
+> 
+
+> 
+>   
 
 > translation->item id='**tab_history**'->text  
-> Changes the Changesets / History Tab Title text.  
+>  
 
 > translation->item id='**tab_errors**'->text  
-> Changes the Documentation Errors Tab Title text.  
+>   
 
 > translation->item id='**crd_todo**'->text  
 > Changes the To Do List Card Title text.  
