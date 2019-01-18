@@ -31,3 +31,16 @@ SQL Language Example - Observation Selection
 >
 > **REGEX SELECTION RESULT** (the highlighted corresponds to the Regular Expression Match):
 > ![](https://github.com/mlimaalves/RegexDocs/blob/master/wiki/img/xml_sql_observation_result.png)
+
+XML Nodes Explanation
+------------------
+[**REGEX/sql.xml BACKUP FILE**](https://github.com/mlimaalves/RegexDocs/blob/master/wiki/files/regex.zip)  
+
+| XML NODE | DESCRIPTION | REGULAR EXPRESSION FLAGS |
+| -------- | ----------- | ------------------------ |
+| `regex-> item id='commentblock'` | Main Identifier node. Detects the Comment Block lines that contains the documentation information. | **global** stops after the first match; **single line** considers the source code as a single line file (line feeds will be ignored); **case insensitive** match. |
+| `regex-> item id='parameters'` | Inside the commentblock, detects the parameters/arguments used by the source-code. | **global** finds all matches (multiple results are possible); **multi line** considers the line feeds as valid characters; **case insensitive** match. |
+| `regex-> item id='return'` | Inside the commentblock, detects the return information. | **global** stops after the first match **multi line** considers the line feeds as valid characters; **multi line** considers the line feeds as valid characters; **case insensitive** match. |
+| `regex-> item id='examples'` | PInside the commentblock, detects the examples/texts of the source-code. | **global** stops after the first match **multi line** considers the line feeds as valid characters; **case insensitive** match. |
+| `regex-> item id='observations'` | Inside the commentblock, detects the examples/observations/descriptions that were documented. | **global** stops after the first match; **multi line** considers the line feeds as valid characters; **case insensitive** match. |
+| `regex-> item id='todo'` | Inside the commentblock, detects the To Do/Pending development list that is currently documented. | **global** stops after the first match; **multi line** considers the line feeds as valid characters; **case insensitive** match. |
