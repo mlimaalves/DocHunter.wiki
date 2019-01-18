@@ -8,14 +8,14 @@ The XML project configuration file must be placed in root folder/configurations.
 
 **EXAMPLE**
 > _XMLWizard.exe configuration:_  
-> foo  
-> The example contains one project only. After clicking Save, the above XMLWizard.exe example generated [this configurations.xml]() file.
+> ![](https://github.com/mlimaalves/RegexDocs/blob/master/wiki/img/xmlwizard_example.png)  
+> The example contains one project only. After clicking Save, the above XMLWizard.exe example generated [this configurations.xml](https://github.com/mlimaalves/RegexDocs/blob/master/wiki/files/configurations.zip) file.
  
 The configurations.xml contains several nodes and attributes. The following table contains a list explaining each one of them:  
 
 XML Nodes Explanation
 ------------------
-[Project Configuration file backup](abc)  
+[Project Configuration file backup](https://github.com/mlimaalves/RegexDocs/blob/master/wiki/files/configurations.zip)  
 
 | XML NODE | DESCRIPTION | MANDATORY? |
 | -------- | ----------- | ---------- |
