@@ -25,7 +25,7 @@ SQL Language Example - Observation Selection
 > ![](https://github.com/mlimaalves/RegexDocs/blob/master/wiki/img/xml_sql_observation_example.png)
 >
 > **REGEX \<text/> EXPLANATION:**  
-> **A:** `@DESCRIPTION' get an expression that matches the characters sequence;  
+> **A:** `@DESCRIPTION` matches the characters sequence;  
 > **B:** `.*` matches as many characters as possible from A until the end of the line;  
 > `/* … */`  
 >
