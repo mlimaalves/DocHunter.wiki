@@ -8,14 +8,14 @@ The XML language files must be placed in root folder/LANGUAGES/. Each file corre
 
 A full list of the ISO 639-1 Standard Language Codes can be found [here](http://www.lingoes.net/en/translator/langcode.htm).  
 
-The Dictionary IDs have of the same concept of Document IDs from the previous setp. They are defined inside each LANGUAGES/xml file. There is already a translation for the Portuguese, Spanish and English languages, and new languages can be added by creating a new file following the ISO Standard (e.g. pt-BR.xml, fr-FR.xml). The texts can be fully customized by the users.  
+The Dictionary IDs have of the same concept of Document IDs from the previous setup. They are defined inside each LANGUAGES/xml file. There is already a translation for the Portuguese, Spanish and English languages, and new languages can be added by creating a new file following the ISO Standard (e.g. pt-BR.xml, fr-FR.xml). The texts can be fully customized by the users.  
 
 XML Nodes Explanation
 ------------------
 [Language file backup](abc)  
 
-| **XML NODE** | **DESCRIPTION** |
-| --- | --- |
+| XML NODE | DESCRIPTION |
+| -------- | ----------- |
 | `translation->item id='btn_search'->text` | Changes the Search Button Background text according to the language that was set. |
 | `translation->item id='tab_documentation'->text` | Changes the Documentation Tab Title text. |
 | `translation->item id='tab_history'->text` | Changes the Changesets / History Tab Title text. |
@@ -28,5 +28,5 @@ XML Nodes Explanation
 | `translation->item id='err_commentblock'->text` | Comment Block not found Errortext. When there is no Comment Block identified by the Regular Expression in the source-code, this error will be showed in the Errors Tab. |
 | `translation->item id='err_param'->text` | Parameter Format Error text.  When one Parameter identified by the Regular Expression in the source-code does not match the correct format, this error will be showed in the Errors Tab. |
 | `translation->item id='err_paramnotfound'->text` | Parameter not found Error text.  When there are no Parameters identified by the Regular Expression in the source-code, this error will be showed in the Errors Tab. |
-| `translation->item id='err_return'->text` | Return Format Error text.  When te Return identified by the Regular Expression in the source-code does not match the correct format, this error will be showed in the Errors Tab. |
+| `translation->item id='err_return'->text` | Return Format Error text.  When the Return identified by the Regular Expression in the source-code does not match the correct format, this error will be showed in the Errors Tab. |
 | `translation->item id='err_returnnotfound'->text` | Return not found Error text.  When there is no Return identified by the Regular Expression in the source-code, this error will be showed in the Errors Tab. |
