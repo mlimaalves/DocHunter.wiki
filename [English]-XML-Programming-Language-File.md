@@ -7,10 +7,10 @@ The XML programming language files must be placed in root folder/REGEX/. Each fi
 
 SQL Language Example - Comment Block Selection
 ------------------
-> **XML PROGRAMMING LANGUAGE EXAMPLE:**  
+> [**REGEX/sql.xml BACKUP FILE**]()  
 > ![](https://github.com/mlimaalves/RegexDocs/blob/master/wiki/img/xml_sql_codeblock_example.png)
 >
-> **REGEX <text/> EXPLANATION:**  
+> **REGEX \<text/> EXPLANATION:**  
 > **A:** `\/\*` is used to match the `/*` characters;  
 > **B:** `.*` matches as many characters as possible from **A** until **C**;  
 > **C:** `\*\/` is use to match from the `*/` characters;  
@@ -21,14 +21,13 @@ SQL Language Example - Comment Block Selection
 
 SQL Language Example - Observation Selection
 ------------------
-> [REGEX/sql.xml Backup file]()
-> ![](https://github.com/mlimaalves/RegexDocs/blob/master/wiki/img/xml_sql_codeblock_example.png)
+> [**REGEX/sql.xml BACKUP FILE**]()  
+> ![](https://github.com/mlimaalves/RegexDocs/blob/master/wiki/img/xml_sql_observation_example.png)
 >
-> **REGEX <text/> EXPLANATION:**  
-> **A:** `\/\*` is used to match the `/*` characters;  
-> **B:** `.*` matches as many characters as possible from **A** until **C**;  
-> **C:** `\*\/` is use to match from the `*/` characters;  
+> **REGEX \<text/> EXPLANATION:**  
+> **A:** `@DESCRIPTION' get an expression that matches the characters sequence;  
+> **B:** `.*` matches as many characters as possible from A until the end of the line;  
 > `/* … */`  
 >
 > **REGEX SELECTION RESULT** (the highlighted corresponds to the Regular Expression Match):
-> ![](https://github.com/mlimaalves/RegexDocs/blob/master/wiki/img/xml_sql_codeblock_result.png)
+> ![](https://github.com/mlimaalves/RegexDocs/blob/master/wiki/img/xml_sql_observation_result.png)
