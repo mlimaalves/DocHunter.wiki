@@ -5,7 +5,8 @@ RegexDocs - A free code tool optimized for creating documentation standards
 XML Project Configuration File
 ------------------
 The XML project configuration file must be placed in root folder/configurations.xml. There should be only one configuration file per application. You can set up to 5 different projects in the same application. You can use the XMLWizard.exe, which is a WPF Form that makes the RegexDocs configuration easier:  
-**EXAMPLE**  
+
+**EXAMPLE**
 > _XMLWizard.exe configuration:_  
 > foo  
 > The example contains one project only. After clicking Save, the above XMLWizard.exe example generated [this configurations.xml]() file.
