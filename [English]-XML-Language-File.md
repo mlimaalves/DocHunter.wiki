@@ -12,7 +12,7 @@ The Dictionary IDs have of the same concept of Document IDs from the previous se
 
 XML Nodes Explanation
 ------------------
-[Language file node list](abc)  
+[Language file backup](abc)  
 
 | **XML NODE** | **DESCRIPTION** |
 | --- | --- |
