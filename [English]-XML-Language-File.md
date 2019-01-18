@@ -3,7 +3,6 @@ RegexDocs - A free code tool optimized for creating documentation standards
 > Detailed explanation of how and what the XML Language File works.
 
 # XML Language File
-------------------
 The XML language files must be placed in root folder/LANGUAGES/. Each file corresponds to a different language that can be applied in your project based on the available Dictionary IDs text. If you have more than one project configured, each project can have a different language. If you set in the configurations.xml file a language that does not exists in the LANGUAGES folder, the XML IDs will not be replaced.  
 
 A full list of the ISO 639-1 Standard Language Codes can be found [here](http://www.lingoes.net/en/translator/langcode.htm).  
