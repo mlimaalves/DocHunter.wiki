@@ -1,6 +1,6 @@
 RegexDocs - A free code tool optimized for creating documentation standards
 =============================================================
-> Detailed explanation of how and what the XML Project Configuration File works.
+> Detailed explanation of how the XML Project Configuration File works.
 
 XML Project Configuration File
 ------------------
