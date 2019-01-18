@@ -7,7 +7,7 @@ The XML programming language files must be placed in root folder/REGEX/. Each fi
 
 SQL Language Example - Comment Block Selection
 ------------------
-> [**REGEX/sql.xml BACKUP FILE**]()  
+> [**REGEX/sql.xml BACKUP FILE**](https://github.com/mlimaalves/RegexDocs/blob/master/wiki/files/regex.zip)  
 > ![](https://github.com/mlimaalves/RegexDocs/blob/master/wiki/img/xml_sql_codeblock_example.png)
 >
 > **REGEX \<text/> EXPLANATION:**  
@@ -21,7 +21,7 @@ SQL Language Example - Comment Block Selection
 
 SQL Language Example - Observation Selection
 ------------------
-> [**REGEX/sql.xml BACKUP FILE**]()  
+> [**REGEX/sql.xml BACKUP FILE**](https://github.com/mlimaalves/RegexDocs/blob/master/wiki/files/regex.zip)  
 > ![](https://github.com/mlimaalves/RegexDocs/blob/master/wiki/img/xml_sql_observation_example.png)
 >
 > **REGEX \<text/> EXPLANATION:**  
