@@ -15,7 +15,7 @@ The configurations.xml contains several nodes and attributes. The following tabl
 
 XML Nodes Explanation
 ------------------
-[Project Configuration file backup](https://github.com/mlimaalves/RegexDocs/blob/master/wiki/files/configurations.zip)  
+[configurations.xml Backup File](https://github.com/mlimaalves/RegexDocs/blob/master/wiki/files/configurations.zip)  
 
 | XML NODE | DESCRIPTION | MANDATORY? |
 | -------- | ----------- | ---------- |
