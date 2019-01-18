@@ -23,13 +23,13 @@ This is a list of the current XML Documentation IDs that are used by the C# code
 > * **&HistoryTabArea&:** For cloud-based projects only. Dynamically creates the History Tab, which contains the Synchronized Commits / Check-ins information. To make it visible, the <history/> Tag must be true inside the configurations.xml file: 
 > ![](https://github.com/mlimaalves/RegexDocs/blob/master/wiki/img/xml_id_historytab_identifier.png)
 ------------------
-> * **&Doc:Description&:** Contains the Observation content from the comment block:  
+> * **&Doc:Observations&:** Contains the Observation content from the comment block:  
 > ![](https://github.com/mlimaalves/RegexDocs/blob/master/wiki/img/xml_id_doc_description_identifier.png)
 ------------------
 > * **&Doc:ToDoList&:** Contains the To Do List Card content from the comment block:  
 > ![](https://github.com/mlimaalves/RegexDocs/blob/master/wiki/img/xml_id_doc_todo_identifier.png)
 ------------------
-> * **&Doc:SyntaxArea&:** Contains the Example Card content from the comment block:  
+> * **&Doc:Examples&:** Contains the Example Card content from the comment block:  
 > ![](https://github.com/mlimaalves/RegexDocs/blob/master/wiki/img/xml_id_doc_syntax_identifier.png)
 ------------------
 > * **&Doc:Param&:** Contains the Parameters Card content from the comment block:  
