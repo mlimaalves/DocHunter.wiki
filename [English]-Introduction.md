@@ -2,9 +2,7 @@ RegexDocs - A free code tool optimized for creating documentation standards
 =============================================================
 > Welcome to the RegexDocs quick introduction.
 
-What is RegexDocs?
-------------------
-
+#What is RegexDocs?
 RegexDocs is a free program for Microsoft Windows. It was developed by Murilo Lima Alves (mlima.louveira@icloud.com) and published under GNU General Public License v3.0 (GNU GPLv3).
 By December 2018, RegexDocs final files were available for the following languages:
 * pt-BR (Portuguese - Brazil).
