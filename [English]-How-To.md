@@ -3,7 +3,7 @@ RegexDocs - A free code tool optimized for creating documentation standards
 > This is a step by step on how to execute RegexDocs in a Windows environment.
 
 # How To
-> 1. Download the [lastest release files](https://github.com/mlimaalves/RegexDocs/blob/master/wiki/files/Release.zip) or access the [code page](https://github.com/mlimaalves/RegexDocs) to download and rebuild the executable.  
+> 1. Download the [lastest release files](https://github.com/mlimaalves/RegexDocs/raw/master/wiki/files/Release.zip) or access the [code page](https://github.com/mlimaalves/RegexDocs) to download and rebuild the executable.  
 
 > 2. After setting up the necessary XML files from the previous steps (i.e. [configurations.xml](https://github.com/mlimaalves/RegexDocs/wiki/%5BEnglish%5D-Project-Configuration-File), [language files](https://github.com/mlimaalves/RegexDocs/wiki/%5BEnglish%5D-XML-Language-File) and [regex files](https://github.com/mlimaalves/RegexDocs/wiki/%5BEnglish%5D-XML-Programming-Language-File)), it is pretty easy to start RegexDocs;  
 
