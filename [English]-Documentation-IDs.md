@@ -1,4 +1,4 @@
-RegexDocs - A free code tool optimized for creating documentation standards
+DocHunter - A free code tool optimized for creating documentation standards
 =============================================================
 > The Documentation IDs are used to correctly fill the documentation content, replacing the &ID& text with the information. They are placed in specific parts of the Navigation.HTML and Code.HTML files
 
