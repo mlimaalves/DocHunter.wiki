@@ -34,7 +34,7 @@ DocHunter - A free code tool optimized for creating documentation standards
 > `[Process 24520][12/10/2018 - 22:50:15] Project 2 Documentation Status: CONCLUDED.`  
 > `[Process 24520][12/10/2018 - 22:50:15] The Update of every project was executed.`  
 
-> 5. You may pass the `-install` parameter to make DocHunter a Windows Service. The Service Name, Display Name and Description are defined in the configurations.xml file by using the \<servicename/>, \<displayname/> and \<servicedescription/> Tags, respectively.  This is a very useful feature if you want to schedule automatic executions every time you startup your computer/server or simply Start and Stop the Windows Service to execute RegexDocs again:  
+> 5. You may pass the `-install` parameter to make DocHunter a Windows Service. The Service Name, Display Name and Description are defined in the configurations.xml file by using the \<servicename/>, \<displayname/> and \<servicedescription/> Tags, respectively.  This is a very useful feature if you want to schedule automatic executions every time you startup your computer/server or simply Start and Stop the Windows Service to execute DocHunter again:  
 > ![](https://github.com/mlimaalves/DocHunter/blob/master/wiki/img/howto_install.png)  
 
 > 6. You may pass the `-uninstall` parameter to make remove the installed DocHunter Windows Service. This action does not delete the application files and its folders:  
