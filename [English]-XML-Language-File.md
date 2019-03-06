@@ -1,4 +1,4 @@
-RegexDocs - A free code tool optimized for creating documentation standards
+DocHunter - A free code tool optimized for creating documentation standards
 =============================================================
 > Detailed explanation of how and what the XML Language File works.
 
@@ -11,7 +11,7 @@ The Dictionary IDs have of the same concept of Document IDs from the previous se
 
 XML Nodes Explanation
 ------------------
-[Language file backup](https://github.com/mlimaalves/RegexDocs/blob/master/wiki/files/languages.zip)  
+[Language file backup](https://github.com/mlimaalves/DocHunter/blob/master/wiki/files/languages.zip)  
 
 | XML NODE | DESCRIPTION |
 | -------- | ----------- |
