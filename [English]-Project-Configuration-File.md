@@ -1,9 +1,9 @@
-RegexDocs - A free code tool optimized for creating documentation standards
+DocHunter - A free code tool optimized for creating documentation standards
 =============================================================
 > Detailed explanation of how the XML Project Configuration File works.
 
 # XML Project Configuration File
-The XML project configuration file must be placed in root folder/configurations.xml. There should be only one configuration file per application. You can set up to 5 different projects in the same application. You can use the XMLWizard.exe, which is a WPF Form that makes the RegexDocs configuration easier:  
+The XML project configuration file must be placed in root folder/configurations.xml. There should be only one configuration file per application. You can set up to 5 different projects in the same application. You can use the XMLWizard.exe, which is a WPF Form that makes the DocHunter configuration easier:  
 
 EXAMPLE
 ------------------
@@ -15,18 +15,18 @@ The configurations.xml contains several nodes and attributes. The following tabl
 
 XML Nodes Explanation
 ------------------
-[configurations.xml Backup File](https://github.com/mlimaalves/RegexDocs/blob/master/wiki/files/configurations.zip)  
+[configurations.xml Backup File](https://github.com/mlimaalves/DocHunter/blob/master/wiki/files/configurations.zip)  
 
 | XML NODE | DESCRIPTION | MANDATORY? |
 | -------- | ----------- | ---------- |
-| `configurations-> service-> servicename` | Windows Service name. | No. Used only if the installation requires an Windows Service to automatically run RegexDocs). |
-| `configurations-> service-> displayname` | Windows Service display name. | No. Used only if the installation requires an Windows Service to automatically run RegexDocs). |
-| `configurations-> service-> servicedescription` | Windows Service description. | No. Used only if the installation requires an Windows Service to automatically run RegexDocs). |
+| `configurations-> service-> servicename` | Windows Service name. | No. Used only if the installation requires an Windows Service to automatically run DocHunter). |
+| `configurations-> service-> displayname` | Windows Service display name. | No. Used only if the installation requires an Windows Service to automatically run DocHunter). |
+| `configurations-> service-> servicedescription` | Windows Service description. | No. Used only if the installation requires an Windows Service to automatically run DocHunter). |
 | `configurations-> projects-> project` | Project node. Every project configuration is inside it. | Yes. The project configurations will be inside this node. |
 | `configurations-> projects-> project nId='?'` | Project attribute. nId goes from 1 to 5 (one nId for each project). | Yes. Used to identify the project order during the documentation creation. |
 | `configurations-> projects-> project type='?'` | Project type. Must be one **local** (when the project files are stored in a local/network drive or **tfvc** (Team Foundation Version Control) Project. | Yes. Used to identify how the history will appear and where the data will come from. |
 | `configurations-> projects-> project-> title` | Project title. Any string can be placed here. | Yes. Used in the .html page title and headers. |
-| `configurations-> projects-> project-> language` | A full list of the ISO 639-1 Standard Language Codes can be found [here](http://www.lingoes.net/en/translator/langcode.htm). | Yes. Also, the language .xml file must be placed inside the LANGUAGES/ folder. Detailed documentation [here](https://github.com/mlimaalves/RegexDocs/wiki/%5BEnglish%5D-XML-Language-File). |
+| `configurations-> projects-> project-> language` | A full list of the ISO 639-1 Standard Language Codes can be found [here](http://www.lingoes.net/en/translator/langcode.htm). | Yes. Also, the language .xml file must be placed inside the LANGUAGES/ folder. Detailed documentation [here](https://github.com/mlimaalves/DocHunter/wiki/%5BEnglish%5D-XML-Language-File). |
 | `configurations-> projects-> project-> extension` | File extension that will be used for the project documentation. Must contain a dot character. | Yes. Files that are not from the same extension will be ignored in the Documentation. |
 | `configurations-> projects-> project-> programminglanguage` | Programming Language that will be used for the project documentation. Any string can be placed here. | Yes. Also, the programming language .xml file must be placed inside the REGEX/ folder. |
 | `configurations-> projects-> project-> deletefiles` | Indicates if the htmlfolder files must be deleted during each execution. **true** (deletes every file to always recreate the documentation) or **false** (deletes only the out of date documentation files according to the SHA-1 key stored in the HTML meta Tag. | No. If it is not filled, the files will not be deleted. |
