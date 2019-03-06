@@ -1,4 +1,4 @@
-RegexDocs - A free code tool optimized for creating documentation standards
+DocHunter - A free code tool optimized for creating documentation standards
 =============================================================
 > How the XML Identifiers are used to transform the raw RegexDocs HTML files into a documentation page.
 
